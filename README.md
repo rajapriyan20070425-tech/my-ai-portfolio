@@ -1,1 +1,2 @@
-# my-ai-portfolio
+#Name :Rajapriyan
+#Department:ECE
