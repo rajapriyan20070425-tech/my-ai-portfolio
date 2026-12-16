@@ -1,0 +1,41 @@
+candidate_id,degree,experience_years,skills,projects,certifications
+C001,B.E. Computer Science,0,Python;SQL;HTML;CSS,Built a student attendance web app,None
+C002,B.Tech Information Technology,1,Java;Spring Boot;MySQL;REST APIs,Created a library management system,Java Foundations
+C003,B.E. Electrical Engineering,2,MATLAB;Simulink;C;Embedded Systems,Designed a motor monitoring prototype,MATLAB Onramp
+C004,B.Sc Data Science,1,Python;Pandas;NumPy;Power BI,Analyzed retail sales trends,Google Data Analytics
+C005,MCA,3,Python;Django;PostgreSQL;Docker,Developed an inventory tracking platform,AWS Cloud Practitioner
+C006,B.E. Mechanical Engineering,0,AutoCAD;SolidWorks;ANSYS,Modeled a compact heat exchanger,None
+C007,B.Tech Artificial Intelligence,2,Python;TensorFlow;Scikit-learn;OpenCV,Built an image classification model,TensorFlow Developer
+C008,B.E. Electronics and Communication,1,C;Arduino;PCB Design;IoT,Created an IoT-based temperature monitor,Introduction to IoT
+C009,B.Com,2,Excel;Tally;Financial Analysis,Prepared a small-business expense dashboard,Tally Certification
+C010,BBA,1,Excel;PowerPoint;Market Research;Communication,Conducted a campus product survey,None
+C011,M.Sc Mathematics,4,Python;R;Statistics;SQL,Built a customer churn analysis report,IBM Data Science
+C012,B.E. Civil Engineering,2,AutoCAD;STAAD.Pro;Revit,Prepared a residential building model,Revit Fundamentals
+C013,B.Tech Information Technology,3,JavaScript;React;Node.js;MongoDB,Built an online event registration portal,Meta Front-End Developer
+C014,B.Sc Computer Science,0,C;Python;Git;Linux,Created a command-line quiz application,None
+C015,M.Tech Power Systems,5,MATLAB;ETAP;Power Systems;PLC,Simulated a distribution network study,PLC Programming
+C016,B.E. Automobile Engineering,1,CATIA;ANSYS;Vehicle Dynamics,Designed a basic electric go-kart chassis,None
+C017,B.Tech Cybersecurity,2,Networking;Linux;Python;SIEM,Created a network log monitoring lab,CompTIA Security+
+C018,B.Sc Statistics,3,R;SQL;Excel;Data Visualization,Analyzed public transport usage data,None
+C019,MCA,1,C#;ASP.NET;SQL Server;Azure,Developed a clinic appointment system,Azure Fundamentals
+C020,B.E. Biomedical Engineering,2,Python;Signal Processing;MATLAB;Sensors,Prototyped a pulse signal display unit,None
+C021,B.Tech Chemical Engineering,0,Aspen Plus;Excel;Process Simulation,Simulated a basic distillation process,None
+C022,B.Sc Physics,2,Python;LabVIEW;Data Analysis,Automated a laboratory measurement log,LabVIEW Core
+C023,B.E. Computer Science,4,Python;FastAPI;PostgreSQL;Kubernetes,Built a scalable document processing API,CKA
+C024,B.Tech Information Technology,0,PHP;Laravel;MySQL;Bootstrap,Created a department notice board,None
+C025,MBA,5,Project Management;Excel;Agile;Stakeholder Management,Coordinated a workflow improvement project,PMP
+C026,B.E. Instrumentation,3,PLC;SCADA;Sensors;Control Systems,Developed a process monitoring dashboard,SCADA Fundamentals
+C027,B.Sc Computer Applications,1,Python;Flask;SQLite;HTML,Built a personal task manager,None
+C028,M.Sc Computer Science,2,Java;Data Structures;Algorithms;Git,Implemented a route planning prototype,Oracle Java Foundations
+C029,B.E. Production Engineering,4,Lean Manufacturing;AutoCAD;Quality Control,Mapped and improved a workshop process,Six Sigma Yellow Belt
+C030,B.Tech Data Engineering,3,Python;Spark;Airflow;AWS;SQL,Created a batch data pipeline,AWS Data Engineer Associate
+C031,B.A. Economics,1,Excel;R;Research;Statistics,Prepared an inflation trend analysis,None
+C032,B.E. Information Science,2,TypeScript;Angular;Java;SQL,Built an internal asset management portal,None
+C033,B.Tech Robotics,1,ROS;C++;Python;Arduino,Programmed a line-following robot prototype,Robotics Basics
+C034,M.Sc Chemistry,3,Python;Excel;Laboratory Analysis;Documentation,Organized experimental results for review,None
+C035,B.E. Computer Science,6,Java;Microservices;Kafka;AWS;Docker,Designed a distributed order processing service,AWS Solutions Architect Associate
+C036,B.Sc Information Systems,2,Power BI;SQL;Excel;Data Cleaning,Built a KPI dashboard for operations data,Microsoft Power BI Data Analyst
+C037,B.Tech Electrical Engineering,1,C;Embedded C;PCB Design;Proteus,Developed a battery status indicator,None
+C038,BBA,0,Communication;Excel;CRM;Research,Prepared a customer feedback summary,HubSpot CRM
+C039,MCA,4,Python;Machine Learning;Flask;PostgreSQL,Created a recommendation system prototype,Microsoft Azure AI Fundamentals
+C040,B.E. Mechanical Engineering,3,SolidWorks;GD&T;ANSYS;Manufacturing,Designed a fixture for a production line,CSWA
