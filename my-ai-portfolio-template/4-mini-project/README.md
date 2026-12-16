@@ -27,6 +27,9 @@ The app calls Groq's OpenAI-compatible API using `openai/gpt-oss-120b`. The requ
 the local environment. Never put a real key in source control. `.env.example` contains only a
 placeholder.
 
+
+
+link == https://my-ai-portfolio-6g64nwzjwp2f5cqu93ci3i.streamlit.app/
 For Streamlit Community Cloud, deploy this repository and add the key in the app's **Settings
 → Secrets**:
 
